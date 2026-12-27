@@ -1,0 +1,7 @@
+name: ara5438
+version: 1.0.0
+description: ARA 5438 Guide Family Reading family agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
